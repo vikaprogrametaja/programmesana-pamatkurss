@@ -35,12 +35,15 @@ ValueError: could not convert string to float. ievadot burtus vietā kur jāieva
 
 vissliktakā kļūda ir ievadīt burtus, jo tad nekads skaitlisks rezultats vairs nav. 
 
-print(17 / 5)rez bija 3.4  print(17 // 5)rez bija 3  print(17 % 5)rez bija 2
+print(17 / 5)rez bija 3.4 [dalīšana ] print(17 // 5)rez bija 3 [dalīšana ar noapaļošanu ] print(17 % 5)rez bija 2 [atlikums aiz komanta dalot veselus sk ]
 
-print(2 ** 3) rez bija 8
+print(2 ** 3) rez bija 8 [kāpināšana ]
 
 print(f"Vidēji {videji} somas") rezultātā bija daudz ciparu aiz komata. 
 
 {:.1f} tas nosaka cik ciparus aiz komata rādīs rezultāts. piemēram tagad ir .1f, tādēļ bija viens cipars aiz komata
 
+## Piezīmes
+## Skaitļu duelītis
+# Lai palaistu manu spēli vajag vs atvērt un nopspiest trijstūrīti labajā augšējā pusē. Formula rezultats = ((speks ** 3) * veiksme // speks) kur // dalīšana bez atlikuma, ** kāpināšana. Programmējot mugurai jābūt taisnai, ekrānam acu līmenī, un ik pēc 20 minūtēm jāatpūtina redze.
 
